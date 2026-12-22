@@ -2,6 +2,8 @@
 
 <p align="center">
   <img src="docs/nexus-q-vault-logo.png" alt="NEXUS-Q Vault logo" width="180">
+
+<img src="docs/nexus-q-vault-banner.png" alt="NEXUS-Q Vault banner" width="100%">
 </p>
 
 <p align="center">
